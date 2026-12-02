@@ -1,0 +1,2 @@
+# terminalsetup
+terminial setup
